@@ -1,0 +1,10 @@
+node_modules
+.next
+next-env.d.ts
+out
+.env
+.env.local
+.env.local.bak
+data
+*.log
+.DS_Store
